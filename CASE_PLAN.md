@@ -1,0 +1,5 @@
+# Prespecified historical slice
+
+Use CA_1 in the M5 validation file. Rank items by mean unit sales on d_1501 through d_1860, keeping items with complete nonnegative training observations and at least 10 selling days. Pick the greatest and least mean (ties by item ID). This targets volume extremes; results apply to two items only. Use expanding origins after d_1860, d_1867, d_1874 with seven-day horizons. Reject missing selected observations; recorded zeros remain zeros. Compare weekly repeat, repository Prophet and globally pooled XGBoost residual correction on identical forecasts, rounded to nonnegative units. Fit every model anew at each cutoff. Ignore unavailable weather and traffic consistently.
+
+Weekly replenish to seven-day forecast, one-day lead time, initial inventory equal to last week's observed unit sales, lost sales, $0.05 per unit of closing inventory per day. Stockout day = actual exceeds units available. Simulations use observed sales as a demand proxy; censored demand is unknown.

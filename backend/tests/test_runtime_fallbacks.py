@@ -32,6 +32,12 @@ class RuntimeFallbackTests(unittest.IsolatedAsyncioTestCase):
         self.assertIsNone(cached)
         self.assertFalse(ping_ok)
 
+    async def test_malformed_cache_is_a_miss(self) -> None:
+        from unittest.mock import AsyncMock
+        cache = CacheService(client=AsyncMock(), ttl_seconds=30)
+        cache._client.get.return_value = b"invalid"
+        self.assertIsNone(await cache.get_json("forecast:test"))
+
     def test_utc_day_bounds_are_timezone_normalized_for_timestamp_columns(self) -> None:
         start_dt, end_dt = db_service.utc_day_bounds(date(2026, 3, 31))
 

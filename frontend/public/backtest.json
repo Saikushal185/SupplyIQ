@@ -1,0 +1,838 @@
+{
+  "summary": {
+    "seasonal": {
+      "wape": 0.2938388625592417,
+      "mae": 7.380952380952381
+    },
+    "prophet": {
+      "wape": 0.5033175355450237,
+      "mae": 12.642857142857142
+    },
+    "hybrid": {
+      "wape": 0.5601895734597157,
+      "mae": 14.071428571428571
+    }
+  },
+  "items": {
+    "HOUSEHOLD_2_202": {
+      "incident": [
+        {
+          "day": 1861,
+          "issued": 1002,
+          "actual": 0,
+          "error": 1002,
+          "fallback": false,
+          "alert": false
+        },
+        {
+          "day": 1862,
+          "issued": 1000,
+          "actual": 0,
+          "error": 1000,
+          "fallback": false,
+          "alert": false
+        },
+        {
+          "day": 1863,
+          "issued": 1000,
+          "actual": 0,
+          "error": 1000,
+          "fallback": false,
+          "alert": true
+        },
+        {
+          "day": 1864,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1865,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1866,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1867,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1868,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1869,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1870,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1871,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1872,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1873,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1874,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1875,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1876,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1877,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1878,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1879,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1880,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1881,
+          "issued": 0,
+          "actual": 0,
+          "error": 0,
+          "fallback": true,
+          "alert": true
+        }
+      ],
+      "training_mean": 0.027777777777777776,
+      "history": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "metrics": {
+        "seasonal": {
+          "wape": null,
+          "mae": 0
+        },
+        "prophet": {
+          "wape": null,
+          "mae": 0
+        },
+        "hybrid": {
+          "wape": null,
+          "mae": 0.2857142857142857
+        }
+      },
+      "simulation": {
+        "seasonal": {
+          "stockout_days": 0,
+          "average_inventory": 0,
+          "holding_cost": 0.0
+        },
+        "prophet": {
+          "stockout_days": 0,
+          "average_inventory": 0,
+          "holding_cost": 0.0
+        },
+        "hybrid": {
+          "stockout_days": 0,
+          "average_inventory": 2.5238095238095237,
+          "holding_cost": 2.6500000000000004
+        }
+      }
+    },
+    "FOODS_3_090": {
+      "incident": [
+        {
+          "day": 1861,
+          "issued": 1058,
+          "actual": 46,
+          "error": 1012,
+          "fallback": false,
+          "alert": false
+        },
+        {
+          "day": 1862,
+          "issued": 1098,
+          "actual": 67,
+          "error": 1031,
+          "fallback": false,
+          "alert": false
+        },
+        {
+          "day": 1863,
+          "issued": 1124,
+          "actual": 69,
+          "error": 1055,
+          "fallback": false,
+          "alert": true
+        },
+        {
+          "day": 1864,
+          "issued": 61,
+          "actual": 47,
+          "error": 14,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1865,
+          "issued": 42,
+          "actual": 90,
+          "error": 48,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1866,
+          "issued": 41,
+          "actual": 28,
+          "error": 13,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1867,
+          "issued": 53,
+          "actual": 30,
+          "error": 23,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1868,
+          "issued": 46,
+          "actual": 40,
+          "error": 6,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1869,
+          "issued": 67,
+          "actual": 63,
+          "error": 4,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1870,
+          "issued": 69,
+          "actual": 58,
+          "error": 11,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1871,
+          "issued": 47,
+          "actual": 56,
+          "error": 9,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1872,
+          "issued": 90,
+          "actual": 45,
+          "error": 45,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1873,
+          "issued": 28,
+          "actual": 30,
+          "error": 2,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1874,
+          "issued": 30,
+          "actual": 38,
+          "error": 8,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1875,
+          "issued": 40,
+          "actual": 42,
+          "error": 2,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1876,
+          "issued": 63,
+          "actual": 43,
+          "error": 20,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1877,
+          "issued": 58,
+          "actual": 92,
+          "error": 34,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1878,
+          "issued": 56,
+          "actual": 66,
+          "error": 10,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1879,
+          "issued": 45,
+          "actual": 40,
+          "error": 5,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1880,
+          "issued": 30,
+          "actual": 36,
+          "error": 6,
+          "fallback": true,
+          "alert": true
+        },
+        {
+          "day": 1881,
+          "issued": 38,
+          "actual": 29,
+          "error": 9,
+          "fallback": true,
+          "alert": true
+        }
+      ],
+      "training_mean": 50.01111111111111,
+      "history": [
+        32,
+        54,
+        74,
+        100,
+        43,
+        38,
+        26,
+        30,
+        69,
+        92,
+        61,
+        42,
+        41,
+        53
+      ],
+      "metrics": {
+        "seasonal": {
+          "wape": 0.2938388625592417,
+          "mae": 14.761904761904763
+        },
+        "prophet": {
+          "wape": 0.5033175355450237,
+          "mae": 25.285714285714285
+        },
+        "hybrid": {
+          "wape": 0.5545023696682464,
+          "mae": 27.857142857142858
+        }
+      },
+      "simulation": {
+        "seasonal": {
+          "stockout_days": 2,
+          "average_inventory": 131,
+          "holding_cost": 137.55
+        },
+        "prophet": {
+          "stockout_days": 0,
+          "average_inventory": 259.7142857142857,
+          "holding_cost": 272.7
+        },
+        "hybrid": {
+          "stockout_days": 0,
+          "average_inventory": 272,
+          "holding_cost": 285.6
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1860,
+      "day": 1861,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 2
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1860,
+      "day": 1862,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1860,
+      "day": 1863,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1860,
+      "day": 1864,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1860,
+      "day": 1865,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1860,
+      "day": 1866,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1860,
+      "day": 1867,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1860,
+      "day": 1861,
+      "actual": 46,
+      "seasonal": 30,
+      "prophet": 59,
+      "hybrid": 58
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1860,
+      "day": 1862,
+      "actual": 67,
+      "seasonal": 69,
+      "prophet": 79,
+      "hybrid": 98
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1860,
+      "day": 1863,
+      "actual": 69,
+      "seasonal": 92,
+      "prophet": 94,
+      "hybrid": 124
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1860,
+      "day": 1864,
+      "actual": 47,
+      "seasonal": 61,
+      "prophet": 88,
+      "hybrid": 104
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1860,
+      "day": 1865,
+      "actual": 90,
+      "seasonal": 42,
+      "prophet": 73,
+      "hybrid": 61
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1860,
+      "day": 1866,
+      "actual": 28,
+      "seasonal": 41,
+      "prophet": 69,
+      "hybrid": 69
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1860,
+      "day": 1867,
+      "actual": 30,
+      "seasonal": 53,
+      "prophet": 78,
+      "hybrid": 76
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1867,
+      "day": 1868,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 2
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1867,
+      "day": 1869,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1867,
+      "day": 1870,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1867,
+      "day": 1871,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 1
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1867,
+      "day": 1872,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1867,
+      "day": 1873,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1867,
+      "day": 1874,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1867,
+      "day": 1868,
+      "actual": 40,
+      "seasonal": 46,
+      "prophet": 61,
+      "hybrid": 42
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1867,
+      "day": 1869,
+      "actual": 63,
+      "seasonal": 67,
+      "prophet": 81,
+      "hybrid": 91
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1867,
+      "day": 1870,
+      "actual": 58,
+      "seasonal": 69,
+      "prophet": 95,
+      "hybrid": 100
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1867,
+      "day": 1871,
+      "actual": 56,
+      "seasonal": 47,
+      "prophet": 88,
+      "hybrid": 100
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1867,
+      "day": 1872,
+      "actual": 45,
+      "seasonal": 90,
+      "prophet": 74,
+      "hybrid": 64
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1867,
+      "day": 1873,
+      "actual": 30,
+      "seasonal": 28,
+      "prophet": 69,
+      "hybrid": 53
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1867,
+      "day": 1874,
+      "actual": 38,
+      "seasonal": 30,
+      "prophet": 76,
+      "hybrid": 74
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1874,
+      "day": 1875,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 1
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1874,
+      "day": 1876,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1874,
+      "day": 1877,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1874,
+      "day": 1878,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1874,
+      "day": 1879,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1874,
+      "day": 1880,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "HOUSEHOLD_2_202",
+      "origin": 1874,
+      "day": 1881,
+      "actual": 0,
+      "seasonal": 0,
+      "prophet": 0,
+      "hybrid": 0
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1874,
+      "day": 1875,
+      "actual": 42,
+      "seasonal": 40,
+      "prophet": 51,
+      "hybrid": 48
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1874,
+      "day": 1876,
+      "actual": 43,
+      "seasonal": 63,
+      "prophet": 70,
+      "hybrid": 79
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1874,
+      "day": 1877,
+      "actual": 92,
+      "seasonal": 58,
+      "prophet": 83,
+      "hybrid": 93
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1874,
+      "day": 1878,
+      "actual": 66,
+      "seasonal": 56,
+      "prophet": 75,
+      "hybrid": 61
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1874,
+      "day": 1879,
+      "actual": 40,
+      "seasonal": 45,
+      "prophet": 59,
+      "hybrid": 85
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1874,
+      "day": 1880,
+      "actual": 36,
+      "seasonal": 30,
+      "prophet": 53,
+      "hybrid": 39
+    },
+    {
+      "item": "FOODS_3_090",
+      "origin": 1874,
+      "day": 1881,
+      "actual": 29,
+      "seasonal": 38,
+      "prophet": 59,
+      "hybrid": 53
+    }
+  ]
+}

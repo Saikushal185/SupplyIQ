@@ -5,7 +5,7 @@ from __future__ import annotations
 from functools import lru_cache
 import logging
 from dataclasses import dataclass
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from statistics import mean, pstdev
 from typing import TYPE_CHECKING, Any, Sequence
@@ -131,6 +131,8 @@ def build_seasonal_baseline_model(history_rows: Sequence[dict[str, object]]) -> 
 def _safe_load_artifact(path: Path) -> Any | None:
     """Loads a joblib artifact when both the dependency and file are available."""
 
+    if path.resolve().parent != ARTIFACT_DIR.resolve():
+        raise ValueError('Model artifact must be inside the trusted local artifact directory')
     if joblib is None or not path.exists():
         return None
     try:
@@ -165,7 +167,10 @@ def get_shap_explainer() -> Any | None:
 def build_prophet_artifact_path(product_id: Any, region_id: Any) -> Path:
     """Builds the scoped Prophet artifact path for a product-region pair."""
 
-    return ARTIFACT_DIR / f"prophet_{product_id}_{region_id}.joblib"
+    path = ARTIFACT_DIR / f"prophet_{product_id}_{region_id}.joblib"
+    if path.resolve().parent != ARTIFACT_DIR.resolve():
+        raise ValueError("Invalid model artifact location")
+    return path
 
 
 @lru_cache(maxsize=512)
@@ -201,6 +206,8 @@ def _coerce_float(value: object, default: float = 0.0) -> float:
 def _coerce_date(value: object) -> date:
     """Normalizes Prophet and SQLAlchemy date values into plain dates."""
 
+    if isinstance(value, datetime):
+        return value.date()
     if isinstance(value, date):
         return value
     if hasattr(value, "date"):
@@ -654,6 +661,15 @@ async def _save_forecast_run(
     )
 
 
+def forecast_from_history(history_rows, prophet_rows, residual_model):
+    """Inference shared by the forecast service and rolling-origin evaluation."""
+    dates = [_coerce_date(row["date"]) for row in prophet_rows]
+    baseline = [_coerce_float(row.get("yhat")) for row in prophet_rows]
+    features = build_future_feature_rows(history_rows, dates, baseline)
+    residuals = _predict_residual_corrections(residual_model, features)
+    return _build_forecast_rows(prophet_rows, residuals), features
+
+
 async def generate_forecast(
     product_id: Any,
     region_id: Any,
@@ -683,15 +699,10 @@ async def generate_forecast(
         prophet_model or load_prophet_model_for_scope(product_id, region_id),
         periods=7,
     )
-    future_dates = [_coerce_date(row["date"]) for row in prophet_rows]
-    baseline_predictions = [_coerce_float(row.get("yhat")) for row in prophet_rows]
-    future_feature_rows = build_future_feature_rows(history_rows, future_dates, baseline_predictions)
-    residual_predictions = _predict_residual_corrections(
-        xgb_model or get_xgb_residual_model(),
-        future_feature_rows,
+    forecast_days, future_feature_rows = forecast_from_history(
+        history_rows, prophet_rows, xgb_model or get_xgb_residual_model()
     )
     shap_values = _compute_shap_values(explainer or get_shap_explainer(), future_feature_rows)
-    forecast_days = _build_forecast_rows(prophet_rows, residual_predictions)
     top_features = summarize_feature_impacts(future_feature_rows, shap_values, top_n=5)
 
     stockout_risk = detect_stockout_risk(

@@ -85,3 +85,5 @@ debug.ts
 *.ipynb
 !/notebooks/
 !/notebooks/**
+
+/m5.zip

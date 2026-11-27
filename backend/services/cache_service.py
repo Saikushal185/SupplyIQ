@@ -58,7 +58,12 @@ class CacheService:
             return None
         if raw_value is None:
             return None
-        return json.loads(raw_value)
+        try:
+            payload = json.loads(raw_value)
+        except (ValueError, UnicodeError):
+            logger.warning("Discarded malformed cached JSON for %s", key)
+            return None
+        return payload if isinstance(payload, (dict, list)) else None
 
     async def set_json(self, key: str, value: object) -> None:
         """Stores JSON-serializable data in Redis with the default TTL."""

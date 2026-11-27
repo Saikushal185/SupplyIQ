@@ -1,3 +1,28 @@
+# When should SupplyIQ serve its hybrid forecast?
+
+On two M5 items at one store, the same-weekday-last-week baseline achieved **29.38% WAPE**, ahead of Prophet (**50.33%**) and the hybrid (**56.02%**). Serve the seasonal baseline on this slice. In the reorder simulation it carried less stock and incurred two additional fast-item stockout days.
+
+**Acceptance test** Rebuild 42 item-day forecasts across three seven-day origins. Replay the induced incident: the third observed error raises an alert, and the next forecast uses the seasonal baseline.
+
+![Forecast and replay](reports/desktop.png)
+
+## Reproduce the case
+
+From this repository with Python 3.12 in an active virtual environment:
+
+```sh
+pip install -r backend/requirements.txt pytest
+curl -L https://raw.githubusercontent.com/Nixtla/m5-forecasts/main/datasets/m5.zip -o m5.zip
+python -m backend.ml.case_study backtest m5.zip
+python -m backend.ml.case_study replay
+python -m pytest backend/tests -q
+cd frontend
+npm ci
+npm run dev
+```
+
+Open **Forecast → Review historical forecasts and monitoring replay**, or `/forecast/evaluation`. The historical review uses the bundled aggregate report and never requires database credentials. [Comparison table, model recommendation and interview notes](HANDOFF.md) · [Selection rule and simulation assumptions](CASE_PLAN.md). The live full-stack demo uses Docker as described below.
+
 # SupplyIQ
 
 SupplyIQ is an ML-powered supply chain intelligence platform. It forecasts product demand seven days ahead using a hybrid model — **Prophet** baselines per product-region pair, a global **XGBoost** residual-correction model, and **SHAP** explainability so every forecast shows *why* the model predicted what it did — and derives stockout alerts, supplier reliability, and regional growth analytics on top of a PostgreSQL + Redis + FastAPI + Next.js stack.
