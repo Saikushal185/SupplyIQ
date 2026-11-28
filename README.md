@@ -4,6 +4,10 @@ On two M5 items at one store, the same-weekday-last-week baseline achieved **29.
 
 **Acceptance test** Rebuild 42 item-day forecasts across three seven-day origins. Replay the induced incident: the third observed error raises an alert, and the next forecast uses the seasonal baseline.
 
+[Watch the 21-second demo — Watch actual sales arrive against the forecasts](reports/demo.mp4)
+
+Music excerpt from “Happy Beats / Business Moves, Vol. 1” by [Sascha Ende](https://ende.app/), trimmed and mixed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ![Forecast and replay](reports/desktop.png)
 
 ## Reproduce the case
